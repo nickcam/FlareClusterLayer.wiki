@@ -16,4 +16,6 @@ A demo is here: [http://flareclusterlayer.azurewebsites.net/](http://flarecluste
 
 Just configure the symbology to be whatever you want by using a class breaks renderer as well.
 
+Tested on Chrome, Firefox, IE10 & 11. Android Chrome and IE10 on Windows Phone 8 .
+
 Enjoy!
